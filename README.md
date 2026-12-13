@@ -237,3 +237,4 @@ IPA 已完成 ZIP 完整性、路径安全、版本、Bundle ID、arm64 Mach-O�
 - 本项目与 Apple、Mirage、Wapixel 及各游戏厂商无隶属关系。
 
 如需自行构建，下载源码 ZIP 后运行 `xcodegen generate`，再使用 Xcode 或仓库内的 GitHub Actions 工作流构建。工作流产物仍是未签名 IPA，安装前必须使用你自己的证书签名。
+ 
